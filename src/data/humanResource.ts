@@ -1,10 +1,3 @@
-interface Experience {
-  company: string;
-  role: string;
-  from: Date;
-  to: Date;
-}
-
 export const experience = [
   {
     company: "Infoapto Technologies",

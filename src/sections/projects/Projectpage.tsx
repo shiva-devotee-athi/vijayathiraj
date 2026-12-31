@@ -79,7 +79,6 @@ const Projectpage: React.FC = () => {
           </motion.p>
         </div>
 
-        {/* Left Column */}
         <div>
           <Swiper
             className="relative !pb-6"
